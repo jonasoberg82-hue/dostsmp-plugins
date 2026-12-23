@@ -1,0 +1,6 @@
+name: DostVisuals
+version: 3.1.0
+main: de.dostsmp.visuals.DostVisuals
+api-version: '1.21.11'
+softdepend: [LuckPerms]
+description: Small-Caps Scoreboard, Tablist, Nametags, Chat-Prefix und Bossbar fuer DostSMP (1.21.11).

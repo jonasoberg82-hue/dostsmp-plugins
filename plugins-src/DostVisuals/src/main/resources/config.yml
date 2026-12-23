@@ -1,0 +1,8 @@
+server-name: "DostSMP"
+season: "Season XI"
+address: "play.dostsmp.de"
+server-level: 1
+bossbar-messages:
+  - "ranked ist da! werde unreal und bekomme rewards (/1v1queue)"
+  - "winter event: neue crate, rang und neues ah (/shop)"
+  - "goldenes bienen egg! in allen 50k beenests - 0.03 chance"
