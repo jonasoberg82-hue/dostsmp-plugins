@@ -1,0 +1,8 @@
+name: DostDiscord
+version: 3.1.0
+main: de.dostsmp.discord.DostDiscord
+api-version: '1.21.11'
+description: Discord-Einladung (/discord) und Webhook-Meldungen fuer DostSMP (1.21.11).
+commands:
+  discord:
+    description: Zeigt den Discord-Link

@@ -1,0 +1,14 @@
+name: DostEconomy
+version: 3.1.0
+main: de.dostsmp.economy.DostEconomy
+api-version: '1.21.11'
+description: Geld-System, Server-Shop (/shop) und Auktionshaus (/ah) mit YAML-Speicherung (1.21.11).
+commands:
+  bal:
+    aliases: [balance]
+  pay:
+    description: Geld ueberweisen
+  shop:
+    description: Server-Shop oeffnen
+  ah:
+    aliases: [auction]
