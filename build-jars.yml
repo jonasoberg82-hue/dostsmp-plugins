@@ -1,1 +1,35 @@
+name: Build DostSMP 1.21.11 Plugins
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21 and Maven cache
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Build all 7 plugins
+        run: |
+          mkdir -p dist
+          for dir in DostVisuals DostTPA DostEconomy DostTeams DostEvents DostRanked DostDiscord; do
+            mvn -B -f "plugins-src/${dir}/pom.xml" clean package
+            cp "plugins-src/${dir}/target/${dir}-3.1.0.jar" "dist/${dir}-3.1.0.jar"
+          done
+
+      - name: Upload ready JARs
+        uses: actions/upload-artifact@v4
+        with:
+          name: DostSMP-Plugins-1.21.11-JARs
+          path: dist/*.jar
 
