@@ -1,8 +1,0 @@
-name: DostRanked
-version: 3.1.0
-main: de.dostsmp.ranked.DostRanked
-api-version: '1.21.11'
-description: Ranked 1v1 Warteschlange (/1v1queue) mit ELO-Punkten (1.21.11).
-commands:
-  1v1queue:
-    description: Betritt oder verlaesst die 1v1-Warteschlange

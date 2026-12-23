@@ -1,8 +1,0 @@
-name: DostTeams
-version: 3.1.0
-main: de.dostsmp.teams.DostTeams
-api-version: '1.21.11'
-description: Eigenstaendiges Team-System (/team create, invite, join, leave, info) (1.21.11).
-commands:
-  team:
-    description: Team-Verwaltung
